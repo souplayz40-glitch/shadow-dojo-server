@@ -1,0 +1,16 @@
+{
+  "name": "shadow-dojo-worldwide-server",
+  "version": "2.3.0",
+  "description": "Worldwide Multiplayer Account, Friends & Real-Time PvP WebSocket Server for Shadow Dojo II: Reborn",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
